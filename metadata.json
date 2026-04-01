@@ -1,0 +1,5 @@
+{
+  "name": "Vehicle Speed Monitoring System",
+  "description": "Real-time vehicle speed monitoring with overspeeding detection and parental notifications.",
+  "requestFramePermissions": ["geolocation"]
+}
